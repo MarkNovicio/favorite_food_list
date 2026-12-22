@@ -16,12 +16,13 @@ favorite_food_list = []
 grocery_list = []
 drinks_list = []
 
+tracker = add_list_item.ItemTracker()
+
 party = {
-    "favorite_food_list": favorite_food_list,
+    "favorite_food_list": tracker.items,
     "grocery_list": grocery_list,
     "drinks_list": drinks_list
 }
-tracker = add_list_item.ItemTracker()
 
 user_input_favorite_food_item = input("Enter favorite food item (or press Enter to finish): ")
 
