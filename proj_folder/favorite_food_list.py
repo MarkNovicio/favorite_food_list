@@ -10,7 +10,7 @@
 # Removes the second item from the list using `.pop()` or `.remove()`.
 # Prints the final list and its length.
 
-favorite_food_list = []
+favorite_food_list = ["cheese"]
 grocery_list = []
 drinks_list = []
 
@@ -19,3 +19,5 @@ party = {
     "grocery_list": grocery_list,
     "drinks_list": drinks_list
 }
+
+print(party["favorite_food_list"])
