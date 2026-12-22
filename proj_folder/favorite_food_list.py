@@ -10,7 +10,9 @@
 # Removes the second item from the list using `.pop()` or `.remove()`.
 # Prints the final list and its length.
 
-favorite_food_list = ["cheese"]
+import add_list_item
+
+favorite_food_list = []
 grocery_list = []
 drinks_list = []
 
@@ -19,5 +21,12 @@ party = {
     "grocery_list": grocery_list,
     "drinks_list": drinks_list
 }
+tracker = add_list_item.ItemTracker()
+
+user_input_favorite_food_item = input("Enter favorite food item (or press Enter to finish): ")
+
+while user_input_favorite_food_item:
+    tracker.add_item(user_input_favorite_food_item)
+    user_input_favorite_food_item = input("Enter favorite food item (or press Enter to finish): ")
 
 print(party["favorite_food_list"])
